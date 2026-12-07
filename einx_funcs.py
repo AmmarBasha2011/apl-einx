@@ -1,32 +1,80 @@
 """مولّد تلقائياً — مكتبة einx لـ APL.
 
-مكتبة docs للغة APL.
+مكتبة einx للغة APL.
 
-كل الأسماء وُلّدت آلياً من معرّفات الحزمة الحقيقية docs، وتُرجم كل اسم إلى مسار
-Python كامل. كل عنصر يشير إلى كائن Python حقيقي في الحزمة.
+الأسماء مأخوذة من سطح الحزمة العام einx: كل اسم عام بيترجم لمسار Python كامل
+وبيشير لكائن حقيقي في الحزمة، حتى لو كان معرّف في موديول داخلي.
 """
 
 import re
 
 EINX_FUNCS = {
-    "دوكس_جيندوكس_بارس_ارجس": "docs.gendocs.parse_args",
-    "دوكس_جيندوكس_باليت_اسم_رتّب_مفتاح": "docs.gendocs.palette_name_sort_key",
-    "دوكس_جيندوكس_جد_باليتيس": "docs.gendocs.find_palettes",
-    "دوكس_جيندوكس_جين_يماجيس": "docs.gendocs.gen_images",
-    "دوكس_جيندوكس_ريندير_دوك_باج": "docs.gendocs.render_doc_page",
-    "دوكس_جيندوكس_مكدوكس": "docs.gendocs.mkdocs",
-    "دوكس_جيندوكس_مين": "docs.gendocs.main",
+    "اينكس_تينسور": "einx.Tensor",
+    "اينكس_أضف": "einx.add",
+    "اينكس_أضف_عند": "einx.add_at",
+    "اينكس_كل": "einx.all",
+    "اينكس_أي": "einx.any",
+    "اينكس_ارانج": "einx.arange",
+    "اينكس_ارجماكس": "einx.argmax",
+    "اينكس_ارجمين": "einx.argmin",
+    "اينكس_ارجسورت": "einx.argsort",
+    "اينكس_تشيك": "einx.check",
+    "اينكس_عدد_نونزيرو": "einx.count_nonzero",
+    "اينكس_ديفيد": "einx.divide",
+    "اينكس_دوت": "einx.dot",
+    "اينكس_يليمينتويس": "einx.elementwise",
+    "اينكس_يكوال": "einx.equal",
+    "اينكس_فليب": "einx.flip",
+    "اينكس_فلور_ديفيد": "einx.floor_divide",
+    "اينكس_جلب_عند": "einx.get_at",
+    "اينكس_جريتير": "einx.greater",
+    "اينكس_جريتير_يكوال": "einx.greater_equal",
+    "اينكس_يد": "einx.id",
+    "اينكس_ليس": "einx.less",
+    "اينكس_ليس_يكوال": "einx.less_equal",
+    "اينكس_سجل_سوفتماكس": "einx.log_softmax",
+    "اينكس_لوجاديكسب": "einx.logaddexp",
+    "اينكس_لوجيكال_اند": "einx.logical_and",
+    "اينكس_لوجيكال_ور": "einx.logical_or",
+    "اينكس_لوجسوميكسب": "einx.logsumexp",
+    "اينكس_مطابقات": "einx.matches",
+    "اينكس_أقصى": "einx.max",
+    "اينكس_ماكسيموم": "einx.maximum",
+    "اينكس_متوسط": "einx.mean",
+    "اينكس_أدنى": "einx.min",
+    "اينكس_مينيموم": "einx.minimum",
+    "اينكس_مولتيبلي": "einx.multiply",
+    "اينكس_نوت_يكوال": "einx.not_equal",
+    "اينكس_برود": "einx.prod",
+    "اينكس_ريرانج": "einx.rearrange",
+    "اينكس_ريدوك": "einx.reduce",
+    "اينكس_رول": "einx.roll",
+    "اينكس_ضبط_عند": "einx.set_at",
+    "اينكس_سوفتماكس": "einx.softmax",
+    "اينكس_سولف": "einx.solve",
+    "اينكس_سولف_اكسيس": "einx.solve_axes",
+    "اينكس_سولف_شابيس": "einx.solve_shapes",
+    "اينكس_رتّب": "einx.sort",
+    "اينكس_ستد": "einx.std",
+    "اينكس_سوبتراكت": "einx.subtract",
+    "اينكس_سوبتراكت_عند": "einx.subtract_at",
+    "اينكس_مجموع": "einx.sum",
+    "اينكس_صحيح_ديفيد": "einx.true_divide",
+    "اينكس_فار": "einx.var",
+    "اينكس_فماب": "einx.vmap",
+    "اينكس_فماب_ويث_اكسيس": "einx.vmap_with_axis",
+    "اينكس_وهير": "einx.where",
 }
 
 EINX_CONSTS = {
 }
 
-IMPORT_MODULES = ['docs', 'docs.gendocs']
-IMPORT_CHECK = r"(?<![\w.])(?:docs)\."
+IMPORT_MODULES = ['einx']
+IMPORT_CHECK = r"(?<![\w.])(?:einx)\."
 IMPORT_STATEMENT = "import " + ", ".join(IMPORT_MODULES)
 
 EINX_HELP = [
-    "# einx - مكتبة docs للغة APL",
+    "# einx - مكتبة einx للغة APL",
 ]
 
 _EINX_TOKEN = re.compile(
