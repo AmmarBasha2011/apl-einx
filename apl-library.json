@@ -1,20 +1,20 @@
 {
-  "name": "einx",
-  "package": "einx",
-  "version": "1.0.0",
-  "title": "مكتبة einx — مكتبة docs للغة APL للغة APL",
-  "description": "مكتبة docs للغة APL. كلمات عربية للغة APL تلف حزمة docs.",
-  "entry": "einx_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "einx"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "einx"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-einx"
+ "name": "einx",
+ "package": "einx",
+ "version": "1.0.0",
+ "title": "مكتبة einx للغة APL",
+ "description": "مكتبة docs للغة APL. كلمات عربية للغة APL تلف حزمة docs.",
+ "entry": "einx_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "einx"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "einx"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-einx"
 }
